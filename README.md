@@ -49,18 +49,6 @@
 ---
 
 
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-  <img src="https://streak-stats.demolab.com?user=ASHIKA22R&theme=tokyonight&hide_border=true" />
-
-</p>
-
-
----
-
 # 💡 Favorite Quote
 
 > "Code is like humor. When you have to explain it, it's bad." – Cory House
