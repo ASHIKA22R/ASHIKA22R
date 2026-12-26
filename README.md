@@ -3,18 +3,16 @@
 <h3 align="center">💻 Full Stack Developer | 🤖 AI Enthusiast | 🚀 Problem Solver</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Reality;MERN+Stack+Developer;Exploring+AI+%26+Machine+Learning;Turning+Coffee+Into+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Reality;MERN+Stack+Developer;Exploring+AI+%26+Machine+Learning;Turning+Coffee+Into+Code" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%"/>
 </p>
 
-<h2>🌟 About Me</h2>
+## 🌟 About Me
 
-<p>
 I'm a passionate developer who loves transforming ideas into functional and meaningful digital experiences.
-</p>
 
 - 💻 Building full-stack applications using the MERN stack.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
@@ -23,46 +21,62 @@ I'm a passionate developer who loves transforming ideas into functional and mean
 - 🤝 Open to collaborations, internships, and exciting opportunities.
 - ⚡ Learn → Build → Break → Improve → Repeat.
 
-<h2>🚀 Featured Projects</h2>
+**My Goal:** Build technology that makes a difference.
+
+---
+
+## 🚀 Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| 🧠 AI Skill Sync | AI-powered skill analysis and career guidance | MERN, Groq API |
-| 🛡️ AI Cyber Guard | AI-powered cybersecurity assistant | MERN, Groq API |
+| 🧠 AI Skill Sync | AI-powered skill analysis and career guidance platform | MERN, Python, Groq API |
+| 🛡️ AI Cyber Guard | AI-powered cybersecurity assistance platform | MERN, Groq API |
 | 👨‍💻 DevCollab | Collaborative platform for developers | MERN Stack |
 
-<h2>🧰 Tech Stack</h2>
+---
+
+## 🧰 Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,cs,html,css,js,react,bootstrap,nodejs,express,mongodb,mysql,php,git,github,vscode,unity,vercel&perline=10" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,cs,html,css,js,react,bootstrap,nodejs,express,mongodb,mysql,php,git,github,vscode,unity,vercel&perline=10" alt="Tech Stack"/>
 </p>
 
-<h2>📊 GitHub Statistics</h2>
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ASHIKA22R&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASHIKA22R&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=ASHIKA22R&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ASHIKA22R&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
+
+---
+
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=ASHIKA22R&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="90%" src="https://streak-stats.demolab.com?user=ASHIKA22R&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-<h2>🌐 Connect With Me</h2>
+---
+
+## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ashika-r-87b3bb329">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
   <a href="https://ashika22r.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=googlechrome" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=googlechrome" alt="Portfolio"/>
   </a>
   <a href="mailto:rashika051@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Gmail"/>
   </a>
 </p>
 
-<h2 align="center">💭 My Developer Mindset</h2>
+---
+
+## 💭 Developer's Mindset
 
 <h3 align="center">
   "Great software isn't built in a day.<br/>
@@ -70,10 +84,13 @@ I'm a passionate developer who loves transforming ideas into functional and mean
 </h3>
 
 <p align="center">
-  💙 Thanks for visiting my GitHub profile!<br/>
-  ⭐ Explore my repositories | 🤝 Let's build something amazing together!
+  💙 Thanks for visiting my GitHub profile!
+  <br/><br/>
+  ⭐ Explore my repositories
+  <br/>
+  🤝 Let's build something amazing together!
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
 </p>
