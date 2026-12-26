@@ -27,7 +27,7 @@ I'm a passionate developer who loves transforming ideas into functional and mean
 
 | Project | Description | Technologies |
 |---|---|---|
-| 🧠 AI Skill Sync | AI-powered skill analysis and career guidance | MERN, Python, Groq API |
+| 🧠 AI Skill Sync | AI-powered skill analysis and career guidance | MERN, Groq API |
 | 🛡️ AI Cyber Guard | AI-powered cybersecurity assistant | MERN, Groq API |
 | 👨‍💻 DevCollab | Collaborative platform for developers | MERN Stack |
 
